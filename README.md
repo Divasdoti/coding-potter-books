@@ -39,6 +39,7 @@ O quadro registra responsabilidades para acompanhamento pela equipe. Os commits,
 | Maria Eduarda Oliveira de Souza | 01889250 | Documentador | Conferir as instruções de instalação, execução e consulta à API. |
 | Gabrielle Sophia Felix Nunes de Souza | 01888389 | Testador | Validar fechamento, carregamento, recuperação e uso em celular (T06–T10). |
 | Júlia Coimbra Ricca | 01881648 | Documentador | Conferir o registro dos resultados e as capturas de tela. |
+| Davi Pinheiro de Carvalho Pereira | 01890677 | Desenvolvedor |
 
 A composição informada pela equipe tem um desenvolvedor. O enunciado solicita pelo menos dois.
 
